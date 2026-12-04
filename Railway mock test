@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BENGALI MEDIUM — Railway Exam Mock Test (25 MCQs)</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+    background: #eef2f6;
+    color: #0f172a;
+    line-height: 1.45;
+  }
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 99;
+    background: #1b365d;
+    color: #fff;
+    padding: 10px 14px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  }
+  .brand {
+    display: inline-block;
+    background: #0f766e;
+    color: #fff;
+    font-size: 10px;
+    font-weight: 800;
+    padding: 2px 7px;
+    border-radius: 3px;
+    letter-spacing: 0.5px;
+    margin-bottom: 3px;
+  }
+  .topbar h1 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 700;
+  }
+  .bar-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 7px;
+    align-items: center;
+  }
+  .pill {
+    background: rgba(255,255,255,0.16);
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  .pill.warn { background: #dc2626; }
+  .btn-sm {
+    background: #0f766e;
+    color: #fff;
+    border: none;
+    border-radius: 20px;
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .wrap {
+    max-width: 820px;
+    margin: 14px auto 36px;
+    padding: 0 12px;
+  }
+  .card {
+    background: #fff;
+    border: 1px solid #cbd5e1;
+    border-left: 4px solid #1b365d;
+    border-radius: 8px;
+    padding: 12px 14px;
+    margin-bottom: 11px;
+  }
+  .name-card {
+    border-left-color: #0f766e;
+  }
+  .name-card input {
+    width: 100%;
+    margin-top: 6px;
+    padding: 8px 10px;
+    border: 1px solid #94a3b8;
+    border-radius: 6px;
+    font-size: 14px;
+  }
+  .q-meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11.5px;
+    color: #475569;
+    font-weight: 700;
+    margin-bottom: 5px;
+  }
+  .q-en {
+    font-size: 14.5px;
+    font-weight: 700;
+    margin-bottom: 3px;
+  }
+  .q-hi {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 9px;
+  }
+  .opt {
+    display: block;
+    padding: 8px 10px;
+    margin-bottom: 6px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background: #f8fafc;
+    font-size: 13.5px;
+    cursor: pointer;
+  }
+  .opt input {
+    margin-right: 8px;
+    transform: scale(1.15);
+  }
+  .opt.ok {
+    background: #dcfce7;
+    border-color: #22c55e;
+    color: #166534;
+    font-weight: 700;
+  }
+  .opt.bad {
+    background: #fee2e2;
+    border-color: #ef4444;
+    color: #991b1b;
+    font-weight: 600;
+  }
+  .fb {
+    display: none;
+    margin-top: 7px;
+    padding: 6px 9px;
+    border-radius: 5px;
+    font-size: 12.5px;
+    font-weight: 700;
+  }
+  .fb.show { display: block; }
+  .fb.ok { background: #dcfce7; color: #166534; }
+  .fb.bad { background: #fee2e2; color: #991b1b; }
+  .fb.skip { background: #fef9c3; color: #854d0e; }
+  .result {
+    display: none;
+    background: #fff;
+    border: 2px solid #1b365d;
+    border-radius: 10px;
+    padding: 14px;
+    margin-bottom: 14px;
+  }
+  .result.show { display: block; }
+  .score-title {
+    font-size: 20px;
+    font-weight: 800;
+    color: #1b365d;
+  }
+  .share-box {
+    width: 100%;
+    margin-top: 10px;
+    padding: 8px;
+    border: 1px solid #94a3b8;
+    border-radius: 6px;
+    font-size: 12.5px;
+    font-family: inherit;
+    background: #f8fafc;
+  }
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 16px;
+  }
+  .btn {
+    border: none;
+    border-radius: 7px;
+    padding: 11px 18px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .btn-primary { background: #1b365d; color: #fff; }
+  .btn-share { background: #0f766e; color: #fff; }
+  .btn-reset { background: #cbd5e1; color: #0f172a; }
+  .footer {
+    text-align: center;
+    font-size: 12px;
+    color: #475569;
+    margin-top: 20px;
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <span class="brand">BENGALI MEDIUM • RAILWAY MOCK TEST</span>
+  <h1>Schedules &amp; Borrowed Sources (25 MCQs)</h1>
+  <div class="bar-row">
+    <span class="pill" id="prog">Answered: 0/25</span>
+    <span class="pill" id="timer">Time: 20:00</span>
+    <button type="button" class="btn-sm" id="negBtn" onclick="toggleNeg()">Neg (-1/3): OFF</button>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="card name-card">
+    <strong style="font-size:13px; color:#1b365d;">Candidate Name (আপনার নাম):</strong>
+    <input type="text" id="cname" placeholder="Enter your name...">
+  </div>
+
+  <div class="result" id="resBox">
+    <div class="score-title" id="scoreLine">Score: 0 / 25</div>
+    <div id="statLine" style="font-size:13px; margin-top:4px; color:#334155;"></div>
+    <textarea class="share-box" id="shareText" rows="4" readonly></textarea>
+    <div style="margin-top:8px;">
+      <button type="button" class="btn btn-share" onclick="copyScore()">Copy Score to Share</button>
+      <span id="copiedMsg" style="font-size:12.5px; font-weight:700; color:#166534; margin-left:8px;"></span>
+    </div>
+  </div>
+
+  <div id="qContainer"></div>
+
+  <div class="actions">
+    <button type="button" class="btn btn-primary" id="subBtn" onclick="gradeTest(false)">Submit Test</button>
+    <button type="button" class="btn btn-reset" onclick="resetAll()">Reset</button>
+  </div>
+
+  <div class="footer"><strong>BENGALI MEDIUM</strong> &bull; RRB NTPC / ALP / Group D / Technician Practice</div>
+</div>
+
+<script>
+var Q = [
+  {id:1, t:"Schedules", en:"How many Schedules were in the original Constitution of India?", hi:"मूल भारतीय संविधान में कितनी अनुसूचियाँ (Schedules) थीं?", o:{A:"6", B:"8", C:"10", D:"12"}, a:"B"},
+  {id:2, t:"Schedules", en:"Which Schedule deals with salaries, allowances, and privileges of constitutional authorities?", hi:"किस अनुसूची में संवैधानिक पदाधिकारियों के वेतन, भत्ते और विशेषाधिकार दिए गए हैं?", o:{A:"1st Schedule", B:"2nd Schedule", C:"3rd Schedule", D:"4th Schedule"}, a:"B"},
+  {id:3, t:"Schedules", en:"Allocation of seats in the Rajya Sabha to States and UTs is covered under which Schedule?", hi:"राज्य सभा में राज्यों और केंद्रशासित प्रदेशों की सीटों का आवंटन किस अनुसूची में है?", o:{A:"3rd Schedule", B:"4th Schedule", C:"5th Schedule", D:"7th Schedule"}, a:"B"},
+  {id:4, t:"6th Schedule", en:"Which four states are covered under the Sixth Schedule (ATMM) for tribal autonomous councils?", hi:"छठी अनुसूची (ATMM) के अंतर्गत जनजातीय स्वायत्त परिषदों में कौन-से चार राज्य शामिल हैं?", o:{A:"Assam, Tripura, Meghalaya, Mizoram", B:"Assam, Manipur, Meghalaya, Nagaland", C:"Arunachal, Tripura, Meghalaya, Mizoram", D:"Assam, Tripura, Nagaland, Sikkim"}, a:"A"},
+  {id:5, t:"6th Schedule", en:"How many elected members are there in an Autonomous District Council (ADC) under the 6th Schedule?", hi:"छठी अनुसूची के तहत स्वायत्त जिला परिषद (ADC) में कितने निर्वाचित सदस्य होते हैं?", o:{A:"20", B:"24", C:"26", D:"30"}, a:"C"},
+  {id:6, t:"7th Schedule", en:"What is the current number of subjects in the State List (7th Schedule)?", hi:"वर्तमान में राज्य सूची (7वीं अनुसूची) में विषयों की संख्या कितनी है?", o:{A:"66", B:"61", C:"52", D:"100"}, a:"B"},
+  {id:7, t:"8th Schedule", en:"Which Constitutional Amendment added Sindhi to the Eighth Schedule?", hi:"किस संविधान संशोधन द्वारा सिंधी भाषा को 8वीं अनुसूची में शामिल किया गया?", o:{A:"21st Amendment, 1967", B:"71st Amendment, 1992", C:"92nd Amendment, 2003", D:"42nd Amendment, 1976"}, a:"A"},
+  {id:8, t:"8th Schedule", en:"Bodo, Dogri, Maithili, and Santhali (BDMS) were added to the 8th Schedule by which amendment?", hi:"बोडो, डोगरी, मैथिली और संथाली (BDMS) को 8वीं अनुसूची में किस संशोधन से जोड़ा गया?", o:{A:"21st CA, 1967", B:"71st CA, 1992", C:"92nd CA, 2003", D:"73rd CA, 1992"}, a:"C"},
+  {id:9, t:"9th Schedule", en:"Which Amendment Act added the Ninth Schedule to the Constitution of India?", hi:"किस संविधान संशोधन अधिनियम द्वारा भारतीय संविधान में 9वीं अनुसूची जोड़ी गई?", o:{A:"1st Amendment Act, 1951", B:"42nd Amendment Act, 1976", C:"52nd Amendment Act, 1985", D:"74th Amendment Act, 1992"}, a:"A"},
+  {id:10, t:"10th Schedule", en:"Under the 10th Schedule (Anti-Defection Law), a member is NOT disqualified if merged with another party by at least:", hi:"10वीं अनुसूची (दल-बदल कानून) के तहत विलय पर सदस्य की सदस्यता कब रद्द नहीं होती?", o:{A:"1/2 members", B:"1/3 members", C:"2/3 members", D:"3/4 members"}, a:"C"},
+  {id:11, t:"11th Schedule", en:"How many items/subjects are listed in the 11th Schedule (Panchayati Raj)?", hi:"11वीं अनुसूची (पंचायती राज) में कुल कितने विषय शामिल हैं?", o:{A:"18", B:"24", C:"29", D:"35"}, a:"C"},
+  {id:12, t:"12th Schedule", en:"The 12th Schedule (Municipalities) was added by which Constitutional Amendment?", hi:"12वीं अनुसूची (नगर पालिकाएँ) किस संविधान संशोधन द्वारा जोड़ी गई?", o:{A:"52nd CA, 1985", B:"73rd CA, 1992", C:"74th CA, 1992", D:"86th CA, 2002"}, a:"C"},
+  {id:13, t:"Sources", en:"Which Act forms the largest single source of the Indian Constitution (around 250 articles)?", hi:"भारतीय संविधान का सबसे बड़ा स्रोत (लगभग 250 अनुच्छेद) कौन-सा अधिनियम है?", o:{A:"Indian Councils Act, 1909", B:"Govt. of India Act, 1919", C:"Govt. of India Act, 1935", D:"Indian Independence Act, 1947"}, a:"C"},
+  {id:14, t:"Borrowed: UK", en:"Single citizenship, Parliamentary system, and Rule of Law are borrowed from which country?", hi:"एकल नागरिकता, संसदीय व्यवस्था और विधि का शासन किस देश के संविधान से लिया गया है?", o:{A:"USA (अमेरिका)", B:"Britain / UK (ब्रिटेन)", C:"Ireland (आयरलैंड)", D:"Canada (कनाडा)"}, a:"B"},
+  {id:15, t:"Borrowed: Ireland", en:"Nomination of 12 members to Rajya Sabha and Directive Principles (DPSP) come from:", hi:"राज्य सभा में 12 सदस्यों का मनोनयन और नीति निदेशक तत्व (DPSP) कहाँ से लिए गए हैं?", o:{A:"Ireland (आयरलैंड)", B:"Australia (ऑस्ट्रेलिया)", C:"Germany (जर्मनी)", D:"South Africa (द. अफ्रीका)"}, a:"A"},
+  {id:16, t:"Borrowed: USA", en:"Judicial Review, Fundamental Rights, and Impeachment of the President are borrowed from:", hi:"न्यायिक पुनरावलोकन, मूल अधिकार और राष्ट्रपति पर महाभियोग कहाँ से लिया गया है?", o:{A:"Britain (ब्रिटेन)", B:"Canada (कनाडा)", C:"USA (अमेरिका)", D:"France (फ्रांस)"}, a:"C"},
+  {id:17, t:"Borrowed: Australia", en:"Joint sitting of both Houses of Parliament and Concurrent List are taken from:", hi:"संसद के दोनों सदनों की संयुक्त बैठक और समवर्ती सूची किस देश से ली गई है?", o:{A:"Australia (ऑस्ट्रेलिया)", B:"USA (अमेरिका)", C:"Russia (रूस)", D:"Japan (जापान)"}, a:"A"},
+  {id:18, t:"Borrowed: France", en:"Ideals of Liberty, Equality, and Fraternity in the Preamble & Republic system come from:", hi:"प्रस्तावना में स्वतंत्रता, समानता, बंधुत्व के आदर्श और गणतंत्रात्मक व्यवस्था कहाँ से ली गई है?", o:{A:"Germany (जर्मनी)", B:"France (फ्रांस)", C:"Ireland (आयरलैंड)", D:"Canada (कनाडा)"}, a:"B"},
+  {id:19, t:"Borrowed: Canada", en:"Federation with a strong Centre, Residuary powers with Centre, and Appointment of Governors come from:", hi:"सशक्त केंद्र के साथ संघीय व्यवस्था, अवशिष्ट शक्तियाँ और राज्यपाल की नियुक्ति कहाँ से ली गई है?", o:{A:"South Africa (द. अफ्रीका)", B:"Canada (कनाडा)", C:"Australia (ऑस्ट्रेलिया)", D:"Britain (ब्रिटेन)"}, a:"B"},
+  {id:20, t:"Borrowed: S. Africa", en:"Procedure for Amendment of the Constitution and election of Rajya Sabha members come from:", hi:"संविधान संशोधन की प्रक्रिया और राज्य सभा सदस्यों के निर्वाचन की व्यवस्था कहाँ से ली गई है?", o:{A:"Russia
